@@ -23,7 +23,7 @@ def ellenoriz_helyiseg(helyiseg):
     if not 2 <= len(helyiseg) <= 40:
         raise ValueError("A helyiség neve 2–40 karakterből álljon.")
     if any(ord(betu) < 32 or ord(betu) == 127 for betu in helyiseg):
-        raise ValueError("A helyiség neve nem tartalmazhat vezérlőkaraktert.")
+        raise ValueError("A helyiség neve nem tartalmazhat ilyen karaktert.")
     return helyiseg
 
 
@@ -121,10 +121,10 @@ class TVMeresTar:
         with Path(fajlnev).open("r", encoding="utf-8") as fajl:
             adatok = json.load(fajl)
         if not isinstance(adatok, dict) or adatok.get("verzio") != 1:
-            raise ValueError("Ismeretlen vagy hibás JSON-adatformátum.")
+            raise ValueError("Ismeretlen, vagy hibás JSON-adatformátum.")
         meresek = adatok.get("meresek")
         if not isinstance(meresek, list) or len(meresek) > MAX_MERESEK:
-            raise ValueError("Hibás méréslista vagy túl sok mérés.")
+            raise ValueError("Hibás méréslista, vagy túl sok mérés.")
         ellenorzott = []
         azonositok = set()
         for elem in meresek:
@@ -133,7 +133,7 @@ class TVMeresTar:
             azonosito = elem.get("id")
             if (type(azonosito) is not int or azonosito < 1
                     or azonosito in azonositok):
-                raise ValueError("Érvénytelen vagy ismétlődő mérésazonosító.")
+                raise ValueError("Érvénytelen, vagy ismétlődő mérésazonosító.")
             azonositok.add(azonosito)
             helyiseg = ellenoriz_helyiseg(elem.get("helyiseg"))
             ertek = elem.get("zaj_db")

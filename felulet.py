@@ -8,8 +8,8 @@ from TV_zajnaplo import TVMeresTar, TV_ertekel_zajszint
 
 
 HATTER = "#f3f6fb"
-FEHER = "#f3f3f3"
-SOTET = "#172b4d"
+FEHER = "#fff"
+SOTET = "#174d49"
 KEK = "#2864b4"
 HALVANY = "#e8f0fc"
 SZURKE = "#62758c"
@@ -29,7 +29,7 @@ class TVZajnaplo:
         self.zaj_val = tk.StringVar(value="42,5")
         self.szuro_val = tk.StringVar(value="Összes helyiség")
         self.status_val = tk.StringVar(
-            value="Készen áll. Adjon meg egy mérést!")
+            value="Adjon meg egy mérést!")
         self._beallitasok()
         self._fejlec()
         self._tartalom()
@@ -72,11 +72,8 @@ class TVZajnaplo:
         tk.Label(fejlec, text="CSENDRADAR", bg=SOTET, fg=FEHER,
                  font=("Segoe UI", 23, "bold")).pack(side="left")
         tk.Label(fejlec, text="Helyiségek zajszintnaplója",
-                 bg=SOTET, fg="#b8cce8", padx=24,
-                 font=("Segoe UI", 11)).pack(side="left", pady=9)
-        tk.Label(fejlec, text="PYTHON • TV", bg="#29466d", fg=FEHER,
-                 padx=12, pady=7, font=("Segoe UI", 9, "bold")
-                 ).pack(side="right")
+                 bg=SOTET, fg="#fcfffe", padx=24,
+                 font=("Segoe UI", 11)).pack(side="right", pady=9)
 
     def _tartalom(self):
         main = tk.Frame(self.root, bg=HATTER, padx=18, pady=16)
@@ -182,7 +179,7 @@ class TVZajnaplo:
                  font=("Segoe UI", 15, "bold")).grid(
                      row=0, column=0, sticky="w")
         self.grafikon_megjegyzes = tk.Label(
-            keret, text="Átlagos zajszint • kisebb érték = csendesebb",
+            keret, text="Átlagos zajszint - kisebb érték = csendesebb",
             bg=FEHER, fg=SZURKE, font=("Segoe UI", 9))
         self.grafikon_megjegyzes.grid(
             row=1, column=0, sticky="w", pady=(3, 10))
@@ -287,9 +284,9 @@ class TVZajnaplo:
             ))
         self.darab_cimke.configure(text=f"{len(meresek)} mérés látható")
         self.grafikon_megjegyzes.configure(
-            text=("Átlagos zajszint • szűrés: " + helyiseg)
+            text=("Átlagos zajszint - szűrés: " + helyiseg)
             if helyiseg else
-            "Átlagos zajszint • kisebb érték = csendesebb")
+            "Átlagos zajszint - kisebb érték = csendesebb")
         self.mentes_jel.configure(
             text="Mentetlen módosítások" if self.mentetlen
             else "Nincs mentetlen módosítás",

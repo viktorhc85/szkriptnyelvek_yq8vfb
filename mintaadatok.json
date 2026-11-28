@@ -1,0 +1,21 @@
+{
+  "verzio": 1,
+  "meresek": [
+    {"id": 1, "helyiseg": "Könyvtár", "zaj_db": 31.2, "idopont": "2026-11-20T10:15"},
+    {"id": 2, "helyiseg": "Kávézó", "zaj_db": 65.0, "idopont": "2026-11-20T14:20"},
+    {"id": 3, "helyiseg": "Dolgozószoba", "zaj_db": 40.1, "idopont": "2026-11-21T08:30"},
+    {"id": 4, "helyiseg": "Tanterem", "zaj_db": 53.0, "idopont": "2026-11-21T11:10"},
+    {"id": 5, "helyiseg": "Hálószoba", "zaj_db": 29.0, "idopont": "2026-11-21T21:40"},
+    {"id": 6, "helyiseg": "Kávézó", "zaj_db": 70.5, "idopont": "2026-11-22T13:45"},
+    {"id": 7, "helyiseg": "Könyvtár", "zaj_db": 34.0, "idopont": "2026-11-22T16:00"},
+    {"id": 8, "helyiseg": "Dolgozószoba", "zaj_db": 37.6, "idopont": "2026-11-23T09:10"},
+    {"id": 9, "helyiseg": "Hálószoba", "zaj_db": 32.4, "idopont": "2026-11-23T20:25"},
+    {"id": 10, "helyiseg": "Tanterem", "zaj_db": 60.5, "idopont": "2026-11-24T11:45"},
+    {"id": 11, "helyiseg": "Kávézó", "zaj_db": 62.3, "idopont": "2026-11-24T17:10"},
+    {"id": 12, "helyiseg": "Könyvtár", "zaj_db": 29.5, "idopont": "2026-11-25T10:00"},
+    {"id": 13, "helyiseg": "Dolgozószoba", "zaj_db": 45.0, "idopont": "2026-11-25T16:40"},
+    {"id": 14, "helyiseg": "Tanterem", "zaj_db": 56.0, "idopont": "2026-11-26T08:55"},
+    {"id": 15, "helyiseg": "Hálószoba", "zaj_db": 30.1, "idopont": "2026-11-26T22:15"},
+    {"id": 16, "helyiseg": "Kávézó", "zaj_db": 68.2, "idopont": "2026-11-27T15:15"}
+  ]
+}
